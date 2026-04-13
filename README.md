@@ -22,7 +22,7 @@ Skilled in **problem-solving, teamwork, and developing efficient solutions** usi
 
 **Methodist College of Engineering and Technology, Hyderabad**  
 B.E. - Computer Science & Engineering  
-📅 2023 – 2026 *(Present)*  
+📅 2022 – 2026 *(Present)*  
 📊 CGPA: **7.3**
 
 **Intermediate (MPC)** – TSWRS/Jr College, Bellampalli  
